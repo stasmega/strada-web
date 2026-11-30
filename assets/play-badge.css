@@ -5,3 +5,9 @@
 .play-badge:hover{opacity:.9}
 .menu-panel .play-badge{display:inline-flex;padding:0;margin:12px 0}
 @media(max-width:620px){.actions .play-badge img{width:202px}.play-badge{max-width:100%}}
+.ios-soon{box-sizing:border-box;display:inline-flex;align-items:center;gap:10px;flex-shrink:0;height:60px;padding:0 20px 0 14px;border:1px solid rgba(21,36,33,.22);border-radius:9px;color:var(--ink,#152421);line-height:1.1;white-space:nowrap;cursor:default}
+.ios-soon svg{width:26px;height:26px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ios-soon>span{display:flex;flex-direction:column;gap:2px}
+.ios-soon small{font-size:11px;font-weight:500;color:var(--muted,#5d6863)}
+.ios-soon strong{font-size:19px;font-weight:600;letter-spacing:-.01em}
+.store-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px}

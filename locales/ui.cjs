@@ -5,6 +5,7 @@ module.exports = [
 ['Strada — Tallinn, one stop ahead','Strada — Tallinn, üks peatus ees','Strada — Таллин, на остановку впереди'],
 ['Skip to content','Liigu põhisisu juurde','Перейти к содержимому'],
 ['Explore the app','Tutvu rakendusega','О приложении'],['Our story','Meie lugu','Наша история'],['Support','Abi','Поддержка'],['Get Strada','Laadi Strada alla','Скачать Strada'],
+['Coming soon to','Varsti','Скоро на'],['iPhone','iPhone\'is','iPhone'],
 ['Get Strada on Google Play','Laadi Strada alla Google Playst','Скачать Strada в Google Play'],['Get it on Google Play','Laadi alla Google Playst','Скачать в Google Play'],
 ['Tallinn.','Tallinn.','Таллин.'],['One stop','Üks peatus','На остановку'],['ahead.','ees.','впереди.'],
 ['Your bus. Your tram. Your way home.','Sinu buss. Sinu tramm. Sinu kodutee.','Твой автобус. Твой трамвай. Твой путь домой.'],
