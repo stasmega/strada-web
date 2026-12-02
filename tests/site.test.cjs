@@ -25,6 +25,6 @@ test('iOS universal links: association file is valid JSON for Strada and covers 
   const file = path.join(root, '.well-known', 'apple-app-site-association');
   const association = JSON.parse(fs.readFileSync(file, 'utf8'));
   const [details] = association.applinks.details;
-  assert.deepEqual(details.appIDs, ['49X8AJZCQK.com.stasmega.strada', '49X8AJZCQK.com.stasmega.strada.dev']);
+  assert.deepEqual(details.appIDs, ['49X8AJZCQK.eu.stradaapp.strada', '49X8AJZCQK.eu.stradaapp.strada.dev']);
   assert.deepEqual(details.components.map(component => component['/']), ['/stop', '/stop/']);
 });
