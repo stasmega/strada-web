@@ -42,13 +42,15 @@ jobs:
       - uses: actions/configure-pages@v5
       # upload-pages-artifact excludes dot-directories, including Android's .well-known.
       # Keep the standard Pages tar format while retaining the domain association.
-      - name: Archive website with Android App Links
+      - name: Archive website with Android App Links and iOS Universal Links
         run: |
           test -s _site/.well-known/assetlinks.json
+          test -s _site/.well-known/apple-app-site-association
           tar --dereference --hard-dereference --directory _site \
             --exclude=.git --exclude=.github \
             -cvf "$RUNNER_TEMP/artifact.tar" .
           tar -tf "$RUNNER_TEMP/artifact.tar" ./.well-known/assetlinks.json
+          tar -tf "$RUNNER_TEMP/artifact.tar" ./.well-known/apple-app-site-association
       - uses: actions/upload-artifact@v4
         with:
           name: github-pages

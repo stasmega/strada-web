@@ -20,3 +20,11 @@ test('the uploaded Google HTML verification file retains its required content', 
   const filename = 'google8e19f1b2b0013f55.html';
   assert.equal(fs.readFileSync(path.join(root, filename), 'utf8').trim(), 'google-site-verification: ' + filename);
 });
+
+test('iOS universal links: association file is valid JSON for Strada and covers shared stops only', () => {
+  const file = path.join(root, '.well-known', 'apple-app-site-association');
+  const association = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const [details] = association.applinks.details;
+  assert.deepEqual(details.appIDs, ['49X8AJZCQK.com.stasmega.strada', '49X8AJZCQK.com.stasmega.strada.dev']);
+  assert.deepEqual(details.components.map(component => component['/']), ['/stop', '/stop/']);
+});

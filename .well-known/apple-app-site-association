@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "49X8AJZCQK.com.stasmega.strada",
+          "49X8AJZCQK.com.stasmega.strada.dev"
+        ],
+        "components": [
+          { "/": "/stop", "comment": "Shared stop: https://stradaapp.eu/stop?id=…" },
+          { "/": "/stop/", "comment": "Shared stop: https://stradaapp.eu/stop/?id=…" }
+        ]
+      }
+    ]
+  }
+}

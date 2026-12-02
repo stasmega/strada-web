@@ -21,7 +21,7 @@ English pages are the source templates. After editing them or translations in `l
 
 Legal source fingerprints prevent silently reusing translations after changing an English document. After updating both legal translations to match an intentional source change, acknowledge it with `node tools/localize.cjs --update-legal-source`.
 
-`home/index.html` retains the old homepage URL. `stop/?id=…` opens a shared stop through `strada://stop/…`. Keep `.well-known/assetlinks.json` and the in-app `strada-content.json` feed intact.
+`home/index.html` retains the old homepage URL. `stop/?id=…` opens a shared stop through `strada://stop/…`. Keep `.well-known/assetlinks.json` (Android App Links), `.well-known/apple-app-site-association` (iOS Universal Links for `/stop/`, Team ID `49X8AJZCQK`) and the in-app `strada-content.json` feed intact.
 
 Search metadata and visible FAQ answers are maintained in `locales/seo.cjs`.
 The generator adds localized `MobileApplication` JSON-LD with one app identity,
